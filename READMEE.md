@@ -78,13 +78,6 @@ Alongside the embedded hardware, we used a local **React (Vite)** frontend paire
 - **Vibration Trend & Health Feedback:** Tracks recent vibration levels against the preset threshold (`0.30 g`) and displays actionable maintenance recommendations.
 - **FastAPI Backend Docs:** Exposes local REST endpoints (`/docs`) for simulation controls and health state evaluation.
 
-| Live Fault Simulation | Motor Monitoring Dashboard |
-| :---: | :---: |
-| ![Live Fault Simulation](website%20uxui/a.png) | ![Motor Monitoring Dashboard](website%20uxui/b.png) |
-
-| Vibration Trend & Health Feedback | FastAPI Swagger Documentation |
-| :---: | :---: |
-| ![Vibration Trend and Feedback](website%20uxui/c.png) | ![FastAPI Docs](website%20uxui/d.png) |
 
 ---
 
